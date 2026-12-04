@@ -100,6 +100,8 @@ adapt it for your team.
 
 ## Meet Current
 
+<img alt="A Current team of two AI agents, Mark and Anne, building and reviewing a Floss website on their own" src="./assets/current-demo.webp">
+
 Floss works with your existing agent. It’s also a core skill of **Current**,
 an upcoming open-source system that coordinates teams of AI agents and
 balances work across your subscriptions so they can work unattended for long
@@ -112,5 +114,3 @@ each other’s work, so it can carry the job through while you step away.
 Current isn’t just for code. Its teams already do real paid work for a business
 outside tech, running long jobs on their own that only need a person to check
 the finished result.
-
-<img alt="A Current team of two AI agents, Mark and Anne, building and reviewing a Floss website on their own" src="./assets/current-demo.webp">
