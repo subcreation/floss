@@ -108,7 +108,7 @@ adapt it for your team.
 <img alt="A Current team of two AI agents, Mark and Anne, building and reviewing a Floss website on their own" src="./assets/current-demo.webp">
 
 Floss works with your existing agent. It’s also a core skill of **Current**,
-an upcoming open-source system that coordinates teams of AI agents and
+an upcoming open-source terminal app that coordinates teams of AI agents and
 balances work across your subscriptions so they can work unattended for long
 stretches—giving you time back.
 
