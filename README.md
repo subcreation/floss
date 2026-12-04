@@ -78,7 +78,7 @@ changed version in history.
 Floss is free and open source. Copy this message into your coding agent:
 
 ```
-Install the Floss skill for yourself from https://github.com/subcreation/floss so it’s available across my projects and in future sessions. Follow it whenever you work with Git.
+Install the Floss skill for yourself from https://github.com/subcreation/floss so it’s available across my projects and in future sessions. Follow it whenever you change files I’d want to keep.
 ```
 
 Or run the installer in your terminal:
