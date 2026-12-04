@@ -62,7 +62,7 @@ while keeping the changed version too.
   </tbody>
   <tbody>
     <tr><th colspan="3" align="center">🌊 Floss + Current</th></tr>
-    <tr><td colspan="3" align="center"><em><a href="#meet-current">Current</a> brings different AI models together in teams that check each other’s work and carry clearly defined jobs through while you step away. Open source, coming soon.</em></td></tr>
+    <tr><td colspan="3" align="center"><em><a href="#meet-current">Current</a> brings different AI models together in teams that check each other’s work and finish clearly defined jobs while you step away. Open source, coming soon.</em></td></tr>
     <tr><td><strong>Current, running Floss and other skills</strong></td><td align="center"><strong>30</strong></td><td align="center">✅ <strong>Yes</strong> + team review</td></tr>
   </tbody>
 </table>
@@ -78,7 +78,9 @@ changed version in history.
 Floss is free and open source. Copy this message into your coding agent:
 
 ```
-Install the Floss skill for yourself from https://github.com/subcreation/floss so it’s available across my projects and in future sessions. Follow it whenever you change files I’d want to keep.
+Install the Floss skill for yourself from https://github.com/subcreation/floss
+so it's available across my projects and in future sessions.
+Follow it whenever you change files I'd want to keep.
 ```
 
 Or run the installer in your terminal:
@@ -92,7 +94,7 @@ Choose the agents you use; Floss will be available across their projects.
 Your agent should already be able to use Git, push branches to your project’s
 remote, and open draft pull requests for review.
 
-Your agent’s report should tell you what it committed and pushed.
+You’ll know it’s working when your agent tells you what it committed and pushed.
 
 For project-only installs, updates, removal, and troubleshooting, see the
 [reference guide](./REFERENCE.md).
